@@ -779,7 +779,8 @@
 <div class="stream">
 
 <p class="opening">
-  Machine learning intern on an automated vehicle damage inspection system.
+  Machine learning intern on an automated vehicle damage inspection system,
+  and <strong>1st place in Track 2 at K-Dub Hacks 2026</strong>.
   Three of my apps are live in production, one on its own domain with a
   published <strong>MCP server</strong> on npm and a <strong>Chrome extension</strong>.
 </p>
@@ -813,6 +814,38 @@
       <a href="https://github.com/Gautamstar/fitfilesize" target="_blank" rel="noopener">Code</a>
       <a href="https://www.npmjs.com/package/fitfilesize-mcp" target="_blank" rel="noopener">npm package</a>
       <a href="https://chromewebstore.google.com/detail/fitfilesize-resize-photo/eggaonpddehbhjcmckfkgfalnhbkoppi" target="_blank" rel="noopener">Chrome extension</a>
+    </p>
+  </article>
+
+  <article class="rec">
+    <h3><a href="https://github.com/lokomurdok89/HackthonSpurs" target="_blank" rel="noopener">Origin Vault</a></h3>
+    <p class="rail"><span class="on">Winner</span><span>2026</span></p>
+    <p class="gloss">K-Dub Hacks 2026 winner. A trade-compliance app that reads invoices, quotes and certificates, flags problems, and keeps unverified origin claims away from buyers.</p>
+    <ul class="pts">
+      <li>Won <strong>1st of 11 teams</strong> in Track 2, built in <strong>48 hours</strong> on a 3-person team</li>
+      <li>Built the React and TypeScript frontend, merging <strong>19 PRs</strong> against a .NET 10, PostgreSQL and OCR backend</li>
+      <li>Flagged duplicate-paid invoices, recoverable surtaxes and expiring certificates from OCR-read documents</li>
+      <li>Gated buyer QR links behind per-field approval of every origin claim</li>
+    </ul>
+    <p class="built"><i>React</i><i>TypeScript</i><i>Vite</i><i>.NET 10</i><i>PostgreSQL</i><i>pgvector</i><i>OCR</i></p>
+    <p class="proofs">
+      <a href="https://github.com/lokomurdok89/HackthonSpurs" target="_blank" rel="noopener">Code</a>
+      <a href="https://kdubhacks.com/recap" target="_blank" rel="noopener">Results</a>
+    </p>
+  </article>
+
+  <article class="rec">
+    <h3><a href="https://github.com/Gautamstar/context-lens" target="_blank" rel="noopener">Context Lens</a></h3>
+    <p class="rail"><span>2026</span></p>
+    <p class="gloss">A Claude Code plugin that shows what fills the context window and where the tokens go.</p>
+    <ul class="pts">
+      <li>Shows context-window usage and where tokens are spent</li>
+      <li>Added ablation that replays the last prompt without each large block to find what changes the answer</li>
+      <li>Wrote <strong>35 tests</strong>; model calls run only after the user confirms an estimated cost</li>
+    </ul>
+    <p class="built"><i>TypeScript</i><i>React</i><i>Claude Code</i></p>
+    <p class="proofs">
+      <a href="https://github.com/Gautamstar/context-lens" target="_blank" rel="noopener">Code</a>
     </p>
   </article>
 
@@ -868,20 +901,6 @@
     </p>
   </article>
 
-  <article class="rec">
-    <h3><a href="https://eda-proj.vercel.app" target="_blank" rel="noopener">EDA Web Service</a></h3>
-    <p class="rail"><span class="on">Live</span><span>2026</span></p>
-    <p class="gloss">Upload a CSV and get back type inference, quality flags, generated insights, and a chart for every column.</p>
-    <ul class="pts">
-      <li>Cut the chart bundle from <strong>5.1 MB to 1.8 MB</strong> by trimming the Plotly&nbsp;build</li>
-      <li>Validated uploads to CSVs under <strong>20 MB</strong> with structured error responses</li>
-      <li>Reports expire after five days through a background cleanup job</li>
-    </ul>
-    <p class="built"><i>FastAPI</i><i>React</i><i>Supabase</i><i>Plotly</i><i>Vercel</i><i>Render</i></p>
-    <p class="proofs">
-      <a href="https://eda-proj.vercel.app" target="_blank" rel="noopener">Live app</a>
-    </p>
-  </article>
 </section>
 
 <!-- ── also shipped ─────────────────────────────────────────────── -->
@@ -894,6 +913,13 @@
     <p class="rail"><span>2026</span></p>
     <p>Fixed a silent failure in a local-first finance app with <strong>29k GitHub stars</strong>, where changing a password on an account with no password method set returned nothing. Reproduced the open issue, wrote the fix and took it through review.</p>
     <p class="built"><i>TypeScript</i><i>Open source</i><i>Code review</i></p>
+  </article>
+
+  <article class="small">
+    <h3><a href="https://eda-proj.vercel.app" target="_blank" rel="noopener">EDA Web Service</a></h3>
+    <p class="rail"><span class="on">Live</span><span>2026</span></p>
+    <p>Upload a CSV and get back type inference, quality flags and a chart for every column. Cut the chart bundle from <strong>5.1 MB to 1.8 MB</strong> by trimming the Plotly build; reports expire after five days through a background cleanup job.</p>
+    <p class="built"><i>FastAPI</i><i>React</i><i>Supabase</i><i>Plotly</i><i>Vercel</i><i>Render</i></p>
   </article>
 
   <article class="small">
@@ -942,12 +968,12 @@
     <p class="seat">Sphere Global &middot;&nbsp;Remote &middot;&nbsp;Aug 2026 to present</p>
     <p class="rail"><span>2026</span></p>
     <ul class="pts">
-      <li>Built a generator that turns clean vehicle photos into YOLO-labeled damage with pixel-exact masks, <strong>~1 s per image</strong> on CPU</li>
-      <li>Produced around <strong>12,000 labeled images</strong> on one CPU-only laptop, keeping customer photos on-site</li>
-      <li>Benchmarked <strong>SDXL and FLUX</strong> against a procedural optical model, which won on accuracy, speed and cost per image</li>
-      <li>Root-caused a labeling bug that mislabeled <strong>39% of training images</strong>; added a YOLO vehicle check before SAM 2.1 segmentation</li>
-      <li>Handed the labeling team a single <strong>84 MB executable</strong>, so teammates without Python could run it</li>
-      <li>Labeling tabs write the team&rsquo;s existing <strong>79-class</strong> Label Studio format</li>
+      <li>Built tools with the labelling team that cut <strong>60-80 daily hand-labelled photos</strong> from a full day to <strong>~1 hour</strong></li>
+      <li>Generated <strong>~12,000 auto-labelled damage images</strong> at <strong>~1 s each</strong> using a Python and OpenCV synthetic data tool</li>
+      <li>Fixed a bug mislabelling <strong>39% of training images</strong> by adding a YOLO check so labels cover the car</li>
+      <li>Rolled out GPU background removal to coworkers via ONNX Runtime, cutting <strong>~10 s to ~1.4 s</strong> per photo</li>
+      <li>Packaged the tool as a PyInstaller desktop app teammates run without a Python setup</li>
+      <li>Cut the codebase from <strong>22 modules to 6</strong> with identical output and wrote handover docs</li>
     </ul>
   </article>
 
@@ -956,19 +982,11 @@
     <p class="seat">PAMT Consulting, now Ateko (a Bell Canada company) &middot;&nbsp;Remote &middot;&nbsp;Sep to Dec 2024 and Sep to Dec 2025</p>
     <p class="rail"><span>2024</span><span>2025</span></p>
     <ul class="pts">
-      <li>Cut new-hire onboarding handling time <strong>~30%</strong> by replacing a manual process with a Flow Designer workflow</li>
-      <li>Wrote and ran test cases for workflows, integrations and APIs across dev, test and production</li>
-      <li>Tracked down bugs in client builds and checked each fix in every environment before release</li>
-      <li>Kept update sets organized and wrote up test results for the dev team</li>
-    </ul>
-  </article>
-
-  <article class="post">
-    <h3>Lot Associate</h3>
-    <p class="seat">The Home Depot &middot;&nbsp;Guelph, Ontario &middot;&nbsp;Jan to May 2022</p>
-    <p class="rail"><span>2022</span></p>
-    <ul class="pts">
-      <li>Kept the lot stocked and organized and helped customers in a high-traffic&nbsp;store</li>
+      <li>Cut new-hire onboarding time <strong>~30%</strong> by replacing a manual process with a Flow Designer workflow</li>
+      <li>Tested a <strong>5-step HR onboarding flow</strong> end to end for a post-secondary client, verifying form data reached the correct User, HR Profile and HR Case records</li>
+      <li>Tested each step by impersonating the new employee to catch user-facing issues</li>
+      <li>Reproduced bugs with the dev team and verified each fix across environments before release</li>
+      <li>Wrote and ran test cases for workflows, integrations and APIs in development and production</li>
     </ul>
   </article>
 </section>
@@ -1027,6 +1045,12 @@
     <ul class="pts">
       <li>Seven-course program covering statistics, Python, regression analysis, machine learning, and visualization</li>
     </ul>
+  </article>
+
+  <article class="post">
+    <h3>Communities</h3>
+    <p class="seat">Builderloo &middot;&nbsp;Sep 2026 to present &middot;&nbsp;GDG on Campus Conestoga &middot;&nbsp;2022 to Dec 2025</p>
+    <p class="rail"><span>2022 to now</span></p>
   </article>
 </section>
 
